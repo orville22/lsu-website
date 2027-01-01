@@ -49,6 +49,10 @@ export const interactiveKeys = [
   'q4-1-commutability',
   'q4-2-target-builder',
   'q4-2-own-vs-manufacturer',
+  'q4-3-lj-patterns',
+  'q4-3-error-types',
+  'q4-4-rule-checker',
+  'q4-4-multirule-flow',
 ] as const;
 
 export type InteractiveKey = (typeof interactiveKeys)[number];

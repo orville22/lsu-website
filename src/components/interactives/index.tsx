@@ -50,6 +50,10 @@ import { QcLevels } from './q4-1/qc-levels';
 import { Commutability } from './q4-1/commutability';
 import { TargetBuilder } from './q4-2/target-builder';
 import { OwnVsManufacturer } from './q4-2/own-vs-manufacturer';
+import { LjPatterns } from './q4-3/lj-patterns';
+import { ErrorTypes } from './q4-3/error-types';
+import { RuleChecker } from './q4-4/rule-checker';
+import { MultiruleFlow } from './q4-4/multirule-flow';
 
 export const interactives: Record<InteractiveKey, ComponentType> = {
   'c1-1-concentration': ConcentrationBeaker,
@@ -97,6 +101,10 @@ export const interactives: Record<InteractiveKey, ComponentType> = {
   'q4-1-commutability': Commutability,
   'q4-2-target-builder': TargetBuilder,
   'q4-2-own-vs-manufacturer': OwnVsManufacturer,
+  'q4-3-lj-patterns': LjPatterns,
+  'q4-3-error-types': ErrorTypes,
+  'q4-4-rule-checker': RuleChecker,
+  'q4-4-multirule-flow': MultiruleFlow,
 };
 
 export function Interactive({ name, caption }: { name: InteractiveKey; caption?: string }) {
