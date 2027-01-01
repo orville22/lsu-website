@@ -1114,3 +1114,45 @@ svg.ix-narrow .rs-where {
   border-radius: 50%;
   border: 1px solid var(--ix-outline);
 }
+
+/* Number-entry grid (C1.6 fractional excretion, Q4 calculators) */
+.ix-controls-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+@media (max-width: 560px) {
+  .ix-controls-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+.ix-control input[type='number'] {
+  font: inherit;
+  font-family: var(--font-mono);
+  width: 100%;
+  min-height: 40px;
+  padding: var(--space-1) var(--space-2);
+  border: 1.5px solid var(--ix-outline);
+  border-radius: var(--radius-control);
+  background: var(--ix-node);
+  color: var(--ix-ink);
+}
+.ix-unit {
+  font-family: var(--font-mono);
+  font-size: var(--text-caption);
+  color: var(--ix-muted);
+}
+.ix-control-check {
+  flex-direction: row;
+  align-items: center;
+  gap: var(--space-2);
+  grid-column: 1 / -1;
+  min-height: 40px;
+}
+.ix-control-check input {
+  width: 20px;
+  height: 20px;
+  accent-color: var(--ix-accent);
+}
+.ix-stats dd.ix-struck {
+  text-decoration: line-through;
+  color: var(--ix-muted);
+}

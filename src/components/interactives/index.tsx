@@ -39,6 +39,10 @@ import { PolyuriaCompare } from './c1-5/polyuria-compare';
 import { HyperWorkup } from './c1-5/hyper-workup';
 import { CopeptinTests } from './c1-5/copeptin-tests';
 import { DeprivationTest } from './c1-5/deprivation-test';
+import { ConcentrationAmount } from './c1-6/concentration-amount';
+import { FeCalculator } from './c1-6/fe-calculator';
+import { SgOsmolality } from './c1-6/sg-osmolality';
+import { WhichUrineTest } from './c1-6/which-urine-test';
 
 export const interactives: Record<InteractiveKey, ComponentType> = {
   'c1-1-concentration': ConcentrationBeaker,
@@ -75,6 +79,10 @@ export const interactives: Record<InteractiveKey, ComponentType> = {
   'c1-5-hyper-workup': HyperWorkup,
   'c1-5-copeptin-tests': CopeptinTests,
   'c1-5-deprivation-test': DeprivationTest,
+  'c1-6-concentration-amount': ConcentrationAmount,
+  'c1-6-fe-calculator': FeCalculator,
+  'c1-6-sg-osmolality': SgOsmolality,
+  'c1-6-which-urine-test': WhichUrineTest,
 };
 
 export function Interactive({ name, caption }: { name: InteractiveKey; caption?: string }) {
