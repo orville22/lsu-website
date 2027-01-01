@@ -34,6 +34,11 @@ import { WaterFraction } from './c1-4/water-fraction';
 import { DilutionSteps } from './c1-4/dilution-steps';
 import { GapCheck } from './c1-4/gap-check';
 import { Ultracentrifuge } from './c1-4/ultracentrifuge';
+import { ThirstDefence } from './c1-5/thirst-defence';
+import { PolyuriaCompare } from './c1-5/polyuria-compare';
+import { HyperWorkup } from './c1-5/hyper-workup';
+import { CopeptinTests } from './c1-5/copeptin-tests';
+import { DeprivationTest } from './c1-5/deprivation-test';
 
 export const interactives: Record<InteractiveKey, ComponentType> = {
   'c1-1-concentration': ConcentrationBeaker,
@@ -65,6 +70,11 @@ export const interactives: Record<InteractiveKey, ComponentType> = {
   'c1-4-dilution-steps': DilutionSteps,
   'c1-4-gap-check': GapCheck,
   'c1-4-ultracentrifuge': Ultracentrifuge,
+  'c1-5-thirst-defence': ThirstDefence,
+  'c1-5-polyuria-compare': PolyuriaCompare,
+  'c1-5-hyper-workup': HyperWorkup,
+  'c1-5-copeptin-tests': CopeptinTests,
+  'c1-5-deprivation-test': DeprivationTest,
 };
 
 export function Interactive({ name, caption }: { name: InteractiveKey; caption?: string }) {

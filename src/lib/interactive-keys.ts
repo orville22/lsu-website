@@ -33,6 +33,11 @@ export const interactiveKeys = [
   'c1-4-dilution-steps',
   'c1-4-gap-check',
   'c1-4-ultracentrifuge',
+  'c1-5-thirst-defence',
+  'c1-5-polyuria-compare',
+  'c1-5-hyper-workup',
+  'c1-5-copeptin-tests',
+  'c1-5-deprivation-test',
 ] as const;
 
 export type InteractiveKey = (typeof interactiveKeys)[number];
