@@ -25,6 +25,15 @@ import { PlasmaLitre } from './c1-2/plasma-litre';
 import { CellVolume } from './c1-1/cell-volume';
 import { UnderfilledArteries } from './c1-1/underfilled-arteries';
 import { FreezingCurve } from './c1-2/freezing-curve';
+import { BrainAdaptation } from './c1-3/brain-adaptation';
+import { ThreeQuestions } from './c1-3/three-questions';
+import { GlucoseCorrection } from './c1-3/glucose-correction';
+import { SoluteLimit } from './c1-3/solute-limit';
+import { CorrectionTracker } from './c1-3/correction-tracker';
+import { WaterFraction } from './c1-4/water-fraction';
+import { DilutionSteps } from './c1-4/dilution-steps';
+import { GapCheck } from './c1-4/gap-check';
+import { Ultracentrifuge } from './c1-4/ultracentrifuge';
 
 export const interactives: Record<InteractiveKey, ComponentType> = {
   'c1-1-concentration': ConcentrationBeaker,
@@ -47,6 +56,15 @@ export const interactives: Record<InteractiveKey, ComponentType> = {
   'c1-1-cell-volume': CellVolume,
   'c1-1-underfilled-arteries': UnderfilledArteries,
   'c1-2-freezing-curve': FreezingCurve,
+  'c1-3-brain-adaptation': BrainAdaptation,
+  'c1-3-three-questions': ThreeQuestions,
+  'c1-3-glucose-correction': GlucoseCorrection,
+  'c1-3-solute-limit': SoluteLimit,
+  'c1-3-correction-tracker': CorrectionTracker,
+  'c1-4-water-fraction': WaterFraction,
+  'c1-4-dilution-steps': DilutionSteps,
+  'c1-4-gap-check': GapCheck,
+  'c1-4-ultracentrifuge': Ultracentrifuge,
 };
 
 export function Interactive({ name, caption }: { name: InteractiveKey; caption?: string }) {

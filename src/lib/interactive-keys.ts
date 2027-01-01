@@ -24,6 +24,15 @@ export const interactiveKeys = [
   'c1-1-cell-volume',
   'c1-1-underfilled-arteries',
   'c1-2-freezing-curve',
+  'c1-3-brain-adaptation',
+  'c1-3-three-questions',
+  'c1-3-glucose-correction',
+  'c1-3-solute-limit',
+  'c1-3-correction-tracker',
+  'c1-4-water-fraction',
+  'c1-4-dilution-steps',
+  'c1-4-gap-check',
+  'c1-4-ultracentrifuge',
 ] as const;
 
 export type InteractiveKey = (typeof interactiveKeys)[number];
