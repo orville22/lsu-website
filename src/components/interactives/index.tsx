@@ -54,6 +54,10 @@ import { LjPatterns } from './q4-3/lj-patterns';
 import { ErrorTypes } from './q4-3/error-types';
 import { RuleChecker } from './q4-4/rule-checker';
 import { MultiruleFlow } from './q4-4/multirule-flow';
+import { SigmaCalculator } from './q4-5/sigma-calculator';
+import { CriticalError } from './q4-5/critical-error';
+import { RunSize } from './q4-6/run-size';
+import { BracketedQc } from './q4-6/bracketed-qc';
 
 export const interactives: Record<InteractiveKey, ComponentType> = {
   'c1-1-concentration': ConcentrationBeaker,
@@ -105,6 +109,10 @@ export const interactives: Record<InteractiveKey, ComponentType> = {
   'q4-3-error-types': ErrorTypes,
   'q4-4-rule-checker': RuleChecker,
   'q4-4-multirule-flow': MultiruleFlow,
+  'q4-5-sigma-calculator': SigmaCalculator,
+  'q4-5-critical-error': CriticalError,
+  'q4-6-run-size': RunSize,
+  'q4-6-bracketed-qc': BracketedQc,
 };
 
 export function Interactive({ name, caption }: { name: InteractiveKey; caption?: string }) {

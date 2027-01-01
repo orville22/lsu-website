@@ -53,6 +53,10 @@ export const interactiveKeys = [
   'q4-3-error-types',
   'q4-4-rule-checker',
   'q4-4-multirule-flow',
+  'q4-5-sigma-calculator',
+  'q4-5-critical-error',
+  'q4-6-run-size',
+  'q4-6-bracketed-qc',
 ] as const;
 
 export type InteractiveKey = (typeof interactiveKeys)[number];
