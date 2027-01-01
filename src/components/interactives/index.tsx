@@ -58,6 +58,10 @@ import { SigmaCalculator } from './q4-5/sigma-calculator';
 import { CriticalError } from './q4-5/critical-error';
 import { RunSize } from './q4-6/run-size';
 import { BracketedQc } from './q4-6/bracketed-qc';
+import { MovingAverage } from './q4-7/moving-average';
+import { BlockTradeoff } from './q4-7/block-tradeoff';
+import { MultiAnalyser } from './q4-8/multi-analyser';
+import { PatientComparison } from './q4-8/patient-comparison';
 
 export const interactives: Record<InteractiveKey, ComponentType> = {
   'c1-1-concentration': ConcentrationBeaker,
@@ -113,6 +117,10 @@ export const interactives: Record<InteractiveKey, ComponentType> = {
   'q4-5-critical-error': CriticalError,
   'q4-6-run-size': RunSize,
   'q4-6-bracketed-qc': BracketedQc,
+  'q4-7-moving-average': MovingAverage,
+  'q4-7-block-tradeoff': BlockTradeoff,
+  'q4-8-multi-analyser': MultiAnalyser,
+  'q4-8-patient-comparison': PatientComparison,
 };
 
 export function Interactive({ name, caption }: { name: InteractiveKey; caption?: string }) {

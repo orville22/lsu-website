@@ -57,6 +57,10 @@ export const interactiveKeys = [
   'q4-5-critical-error',
   'q4-6-run-size',
   'q4-6-bracketed-qc',
+  'q4-7-moving-average',
+  'q4-7-block-tradeoff',
+  'q4-8-multi-analyser',
+  'q4-8-patient-comparison',
 ] as const;
 
 export type InteractiveKey = (typeof interactiveKeys)[number];
