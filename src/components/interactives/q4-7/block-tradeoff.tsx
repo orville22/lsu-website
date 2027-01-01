@@ -54,9 +54,9 @@ export function BlockTradeoff() {
         height={250}
         spec={{
           x: [0, 85],
-          y: [0, 210],
+          y: [0, 30],
           xTicks: [0, 10, 20, 30, 50, 80],
-          yTicks: [0, 50, 100, 150, 200],
+          yTicks: [0, 10, 20, 30],
           xLabel: 'Block size (results averaged)',
           yLabel: 'Results to detection',
           series: [

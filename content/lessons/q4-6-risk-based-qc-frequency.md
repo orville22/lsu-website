@@ -80,7 +80,7 @@ Table: Factors in setting QC frequency
 | Low sigma | Smaller run size, more controls per event |
 | High test volume | More samples per hour; QC events by sample count |
 | Serious clinical impact of an error | Smaller runs or bracketing |
-| Known instability (reagent on board, calibration drift) | QC aligned with the weak point |
+| Known instability (reagent stability on the analyser, calibration drift) | QC aligned with the weak point |
 
 ## The case
 
