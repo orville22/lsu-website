@@ -1156,3 +1156,50 @@ svg.ix-narrow .rs-where {
   text-decoration: line-through;
   color: var(--ix-muted);
 }
+
+/* Mini bars in tables (L1.4 haemolysis release tiers) */
+.ix-minibar {
+  position: relative;
+  display: inline-block;
+  vertical-align: middle;
+  width: 7.5rem;
+  height: 14px;
+  border: 1.5px solid var(--ix-outline);
+  border-radius: 4px;
+  background: var(--ix-meter-off);
+  overflow: hidden;
+}
+.ix-minibar-fill {
+  position: absolute;
+  inset: 0 auto 0 0;
+  transition: width var(--motion-fast) var(--motion-ease);
+}
+.ix-minibar-tick {
+  position: absolute;
+  top: -2px;
+  bottom: -2px;
+  width: 0;
+  border-left: 1.5px dashed var(--ix-ink);
+}
+.ix-minibar-tick-strong {
+  border-left: 2.5px solid var(--ix-ink);
+}
+.ix-minibar-val {
+  margin-left: var(--space-2);
+  font-family: var(--font-mono);
+  font-size: var(--text-caption);
+}
+.ix-tier-release {
+  background: var(--ix-solid-green);
+}
+.ix-tier-comment {
+  background: var(--ix-solid-mustard);
+}
+.ix-tier-suppress {
+  background: var(--ix-solid-sodium);
+}
+@media (max-width: 560px) {
+  .ix-minibar {
+    width: 4.5rem;
+  }
+}

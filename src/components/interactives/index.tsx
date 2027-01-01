@@ -43,6 +43,9 @@ import { ConcentrationAmount } from './c1-6/concentration-amount';
 import { FeCalculator } from './c1-6/fe-calculator';
 import { SgOsmolality } from './c1-6/sg-osmolality';
 import { WhichUrineTest } from './c1-6/which-urine-test';
+import { HilSpectra } from './l1-4/hil-spectra';
+import { HaemolysisRelease } from './l1-4/haemolysis-release';
+import { HaemolysisOrigin } from './l1-4/haemolysis-origin';
 
 export const interactives: Record<InteractiveKey, ComponentType> = {
   'c1-1-concentration': ConcentrationBeaker,
@@ -83,6 +86,9 @@ export const interactives: Record<InteractiveKey, ComponentType> = {
   'c1-6-fe-calculator': FeCalculator,
   'c1-6-sg-osmolality': SgOsmolality,
   'c1-6-which-urine-test': WhichUrineTest,
+  'l1-4-hil-spectra': HilSpectra,
+  'l1-4-haemolysis-release': HaemolysisRelease,
+  'l1-4-haemolysis-origin': HaemolysisOrigin,
 };
 
 export function Interactive({ name, caption }: { name: InteractiveKey; caption?: string }) {

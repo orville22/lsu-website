@@ -42,6 +42,9 @@ export const interactiveKeys = [
   'c1-6-fe-calculator',
   'c1-6-sg-osmolality',
   'c1-6-which-urine-test',
+  'l1-4-hil-spectra',
+  'l1-4-haemolysis-release',
+  'l1-4-haemolysis-origin',
 ] as const;
 
 export type InteractiveKey = (typeof interactiveKeys)[number];
