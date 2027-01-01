@@ -45,6 +45,10 @@ export const interactiveKeys = [
   'l1-4-hil-spectra',
   'l1-4-haemolysis-release',
   'l1-4-haemolysis-origin',
+  'q4-1-qc-levels',
+  'q4-1-commutability',
+  'q4-2-target-builder',
+  'q4-2-own-vs-manufacturer',
 ] as const;
 
 export type InteractiveKey = (typeof interactiveKeys)[number];

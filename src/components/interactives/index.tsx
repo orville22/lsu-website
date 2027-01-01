@@ -46,6 +46,10 @@ import { WhichUrineTest } from './c1-6/which-urine-test';
 import { HilSpectra } from './l1-4/hil-spectra';
 import { HaemolysisRelease } from './l1-4/haemolysis-release';
 import { HaemolysisOrigin } from './l1-4/haemolysis-origin';
+import { QcLevels } from './q4-1/qc-levels';
+import { Commutability } from './q4-1/commutability';
+import { TargetBuilder } from './q4-2/target-builder';
+import { OwnVsManufacturer } from './q4-2/own-vs-manufacturer';
 
 export const interactives: Record<InteractiveKey, ComponentType> = {
   'c1-1-concentration': ConcentrationBeaker,
@@ -89,6 +93,10 @@ export const interactives: Record<InteractiveKey, ComponentType> = {
   'l1-4-hil-spectra': HilSpectra,
   'l1-4-haemolysis-release': HaemolysisRelease,
   'l1-4-haemolysis-origin': HaemolysisOrigin,
+  'q4-1-qc-levels': QcLevels,
+  'q4-1-commutability': Commutability,
+  'q4-2-target-builder': TargetBuilder,
+  'q4-2-own-vs-manufacturer': OwnVsManufacturer,
 };
 
 export function Interactive({ name, caption }: { name: InteractiveKey; caption?: string }) {
