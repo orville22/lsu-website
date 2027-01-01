@@ -7,7 +7,10 @@
 import { useEffect, useState } from 'react';
 
 export function useSteps(count: number, ms = 3600) {
-  const [step, setStep] = useState(0);
+  // __IX_STEP__ lets the static preview script render a later step; unset on the site.
+  const [step, setStep] = useState(() =>
+    Math.min(count - 1, (globalThis as { __IX_STEP__?: number }).__IX_STEP__ ?? 0),
+  );
   const [playing, setPlaying] = useState(false);
   useEffect(() => {
     if (!playing) return;
